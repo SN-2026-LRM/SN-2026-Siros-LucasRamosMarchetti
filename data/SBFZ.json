@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-12-30T18:49:14.537641+00:00",
+  "updated_at": "2026-12-31T01:33:04.612251+00:00",
   "data_referencia": "2026-12-30",
   "airport_icao": "SBFZ",
   "airport_name": "Fortaleza",
-  "airport_info": {},
+  "airport_info": {
+    "sg_aerodromo_icao": "SBFZ",
+    "sg_aerodromo_iata": "FOR",
+    "descricao": "PINTO MARTINS - FORTALEZA - CE - BRASIL"
+  },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
